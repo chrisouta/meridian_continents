@@ -1,10 +1,10 @@
 # The Meridian: Africa, Oceania and the Americas
 
-From the Niger to the Andes, to walk through in the browser: 1,365 real works in 30 rooms, with labels in English, Japanese and Chinese.
+From the Niger to the Andes, to walk through in the browser: 1,369 real works in 30 rooms, with labels in English, Japanese and Chinese.
 
 **Visit: https://chrisouta.github.io/meridian_continents/**
 
-Behind a gatehouse of mud plaster lies a court with a sunken round plaza, and behind the court three halls: one of stone under a corbelled vault, a gabled house of timber and leaf, and a hall of fitted masonry hung with cloth. To the west are Benin, Ife and the Yoruba, the gold of the Akan, Mali, the masks of the western forests, Congo, Cameroon and Gabon, Ethiopia, music, Polynesia and the islands of South-East Asia. To the east are the Plains, the Pueblos, the Northwest Coast and the Arctic, the Olmec, the Maya, Teotihuacan, Costa Rica and the Caribbean, the gold of Colombia, Chavín, Nasca, the Moche, Sicán and the Inca. It is a sister of [The Meridian](https://chrisouta.github.io/meridian_museum/), the general museum.
+Behind a gatehouse of mud plaster lies a court with a sunken round plaza, and behind the court three halls: one of stone under a corbelled vault, a gabled house of timber and leaf, and a hall of fitted masonry hung with cloth. To the west are Benin, Ife and the Yoruba, the gold of the Akan, Mali, the masks of the western forests, Congo, Cameroon and Gabon, Ethiopia, music, Polynesia and the islands of South-East Asia. To the east are the Plains, the Pueblos, the Northwest Coast and the Arctic, the Olmec, the Maya, Teotihuacan, Costa Rica and the Caribbean, the gold of Colombia, Chavín, Nasca, the Moche, Sicán and the Inca. It is one of the sister houses of [The Meridian](https://chrisouta.github.io/meridian_museum/), and every work has its place in only one of them.
 
 ## Walking
 
